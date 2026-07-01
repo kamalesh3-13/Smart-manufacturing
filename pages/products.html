@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Products - Smart Manufacturing Platform">
+  <title>Products | Smart Manufacturing Platform</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/webp" href="../assets/logo.webp">
+  <style>
+    .product-showcase {
+      background: white;
+      border-radius: 12px;
+      padding: 40px;
+      margin-bottom: 40px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      border-left: 5px solid var(--primary);
+      animation: slideUp 0.6s ease-out;
+    }
+
+    .product-showcase h3 {
+      color: var(--primary);
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .product-showcase p {
+      color: #333;
+      line-height: 1.8;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .product-features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .feature-item {
+      background: linear-gradient(135deg, rgba(255, 140, 0, 0.05), rgba(255, 140, 0, 0.02));
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 3px solid var(--primary);
+      transition: all 0.3s ease;
+    }
+
+    .feature-item:hover {
+      background: linear-gradient(135deg, rgba(255, 140, 0, 0.1), rgba(255, 140, 0, 0.05));
+      transform: translateX(5px);
+    }
+
+    .feature-item h4 {
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    .feature-item p {
+      color: #666;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .pricing-table th {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      padding: 15px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .pricing-table td {
+      padding: 15px;
+      border-bottom: 1px solid #f0f0f0;
+      color: #333;
+    }
+
+    .pricing-table tr:hover {
+      background: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="preloader-content">
+      <div class="logo-preloader">
+        <img src="../assets/logo.webp" alt="Logo">
+      </div>
+      <div class="loading-dots">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="navbar">
+      <a href="../index.html" class="logo">
+        <img src="../assets/logo.webp" alt="Logo">
+      </a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="products.html">Products</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="auth-buttons">
+        <a href="login.html" class="btn btn-text">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home" style="min-height: 50vh;">
+      <div class="hero-content">
+        <h1>Our Product Suite</h1>
+        <p>Comprehensive solutions for every aspect of your manufacturing operations</p>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="section" id="smart-factory">
+      <h2 class="section-title">Smart Factory Platform</h2>
+      <div class="product-showcase">
+        <h3>🏭 Complete Manufacturing Ecosystem</h3>
+        <p>Our flagship platform integrates all your manufacturing systems into one unified, intelligent interface. Monitor production, equipment, and personnel in real-time with advanced analytics and AI-powered insights.</p>
+        
+        <div class="product-features">
+          <div class="feature-item">
+            <h4>📡 Real-Time IoT Integration</h4>
+            <p>Connect all production equipment and sensors for comprehensive data collection</p>
+          </div>
+          <div class="feature-item">
+            <h4>📊 Live Dashboards</h4>
+            <p>Customizable dashboards showing production metrics and KPIs</p>
+          </div>
+          <div class="feature-item">
+            <h4>🔔 Smart Alerts</h4>
+            <p>Instant notifications for critical events and anomalies</p>
+          </div>
+          <div class="feature-item">
+            <h4>📈 Production Analytics</h4>
+            <p>Deep insights into production efficiency and bottlenecks</p>
+          </div>
+          <div class="feature-item">
+            <h4>🎯 Production Planning</h4>
+            <p>AI-optimized scheduling and resource allocation</p>
+          </div>
+          <div class="feature-item">
+            <h4>🔄 Workflow Automation</h4>
+            <p>Automate repetitive tasks and improve efficiency</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="predictive">
+      <h2 class="section-title">Predictive Maintenance</h2>
+      <div class="product-showcase">
+        <h3>🔧 AI-Powered Equipment Health Monitoring</h3>
+        <p>Predict equipment failures before they happen. Our machine learning algorithms analyze equipment patterns and alert you to potential issues, reducing downtime by up to 50% and extending asset lifespan.</p>
+        
+        <div class="product-features">
+          <div class="feature-item">
+            <h4>🤖 Failure Prediction</h4>
+            <p>ML algorithms predict equipment failures days in advance</p>
+          </div>
+          <div class="feature-item">
+            <h4>📊 Sensor Analytics</h4>
+            <p>Continuous monitoring of equipment health metrics</p>
+          </div>
+          <div class="feature-item">
+            <h4>⚙️ Maintenance Scheduling</h4>
+            <p>Optimized maintenance schedules to minimize disruption</p>
+          </div>
+          <div class="feature-item">
+            <h4>📚 Historical Analysis</h4>
+            <p>Learn from equipment history to improve predictions</p>
+          </div>
+          <div class="feature-item">
+            <h4>🔗 Integration Support</h4>
+            <p>Works with existing maintenance management systems</p>
+          </div>
+          <div class="feature-item">
+            <h4>💰 ROI Tracking</h4>
+            <p>Measure maintenance cost savings in real-time</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quality">
+      <h2 class="section-title">Quality Control System</h2>
+      <div class="product-showcase">
+        <h3>🎯 Automated Defect Detection</h3>
+        <p>Ensure consistent product quality with computer vision and deep learning. Detect defects in real-time with 99.9% accuracy, reducing waste and improving customer satisfaction.</p>
+        
+        <div class="product-features">
+          <div class="feature-item">
+            <h4>🎥 Computer Vision</h4>
+            <p>AI-powered visual inspection with high precision</p>
+          </div>
+          <div class="feature-item">
+            <h4>📐 Dimensional Analysis</h4>
+            <p>Automatic measurement and tolerance checking</p>
+          </div>
+          <div class="feature-item">
+            <h4>🏷️ Product Tracking</h4>
+            <p>Full traceability from production to delivery</p>
+          </div>
+          <div class="feature-item">
+            <h4>📋 Quality Reports</h4>
+            <p>Detailed quality metrics and trend analysis</p>
+          </div>
+          <div class="feature-item">
+            <h4>🔄 Batch Management</h4>
+            <p>Manage and track product batches efficiently</p>
+          </div>
+          <div class="feature-item">
+            <h4>⚠️ Non-Conformance</h4>
+            <p>Automated handling of defective products</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="supply">
+      <h2 class="section-title">Supply Chain Optimization</h2>
+      <div class="product-showcase">
+       
+        <h3>🌐 End-to-End Supply Chain Visibility</h3>
+        <p>Optimize your entire supply chain with real-time visibility and predictive analytics. Reduce lead times, minimize inventory costs, and improve supplier relationships.</p>
+        
+        <div class="product-features">
+          <div class="feature-item">
+            <h4>📍 Real-Time Tracking</h4>
+            <p>Track materials and products throughout the supply chain</p>
+          </div>
+          <div class="feature-item">
+            <h4>📦 Inventory Management</h4>
+            <p>Optimize stock levels and reduce carrying costs</p>
+          </div>
+          <div class="feature-item">
+            <h4>🤝 Supplier Portal</h4>
+            <p>Collaborate with suppliers on demand planning</p>
+          </div>
+          <div class="feature-item">
+            <h4>📊 Demand Forecasting</h4>
+            <p>AI-powered forecasts for better planning</p>
+          </div>
+          <div class="feature-item">
+            <h4>🚚 Logistics Optimization</h4>
+            <p>Optimize routes and delivery schedules</p>
+          </div>
+          <div class="feature-item">
+            <h4>💼 Supplier Analytics</h4>
+            <p>Performance metrics for all suppliers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="section" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.02) 0%, rgba(26, 26, 26, 0.02) 100%);">
+      <h2 class="section-title">Product Pricing</h2>
+      <div style="overflow-x: auto;">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Features</th>
+              <th>Starting Price</th>
+              <th>Best For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Smart Factory</strong></td>
+              <td>Real-time monitoring, Basic analytics, Dashboards</td>
+              <td>$999/month</td>
+              <td>Growing manufacturers</td>
+            </tr>
+            <tr>
+              <td><strong>Predictive Maintenance</strong></td>
+              <td>AI predictions, Equipment analytics, Alerts</td>
+              <td>$599/month</td>
+              <td>Equipment-heavy operations</td>
+            </tr>
+            <tr>
+              <td><strong>Quality Control</strong></td>
+              <td>Vision inspection, Defect detection, Reporting</td>
+              <td>$749/month</td>
+              <td>Quality-focused companies</td>
+            </tr>
+            <tr>
+              <td><strong>Supply Chain</strong></td>
+              <td>Tracking, Inventory mgmt, Forecasting</td>
+              <td>$849/month</td>
+              <td>Complex supply networks</td>
+            </tr>
+            <tr>
+              <td><strong>Complete Suite</strong></td>
+              <td>All products included</td>
+              <td>$2,299/month</td>
+              <td>Enterprise operations</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section" style="text-align: center; background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); color: white;">
+      <h2 class="section-title" style="color: white;">Ready to Transform Your Operations?</h2>
+      <p style="font-size: 18px; margin-bottom: 30px; opacity: 0.9;">Start with a free 14-day trial. No credit card required.</p>
+      <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+        <a href="signup.html" class="btn btn-primary">Start Free Trial</a>
+        <a href="contact.html" class="btn btn-outline" style="border-color: white; color: white;">Contact Sales</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p style="margin-bottom: 15px; color: #ccc;">Leading provider of smart manufacturing solutions for Industry 4.0.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" title="Facebook">f</a>
+          <a href="#" class="social-link" title="Twitter">𝕏</a>
+          <a href="#" class="social-link" title="LinkedIn">in</a>
+          <a href="#" class="social-link" title="Instagram">📷</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="#smart-factory">Smart Factory</a></li>
+          <li><a href="#predictive">Predictive Maintenance</a></li>
+          <li><a href="#quality">Quality Control</a></li>
+          <li><a href="#supply">Supply Chain</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Newsletter</h3>
+        <p style="margin-bottom: 15px; color: #ccc; font-size: 14px;">Subscribe for updates.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Smart Manufacturing Platform. All rights reserved. | <a href="#" style="color: var(--primary);">Privacy Policy</a> | <a href="#" style="color: var(--primary);">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" style="position: fixed; bottom: 20px; right: 20px; width: 50px; height: 50px; border-radius: 50%; background: var(--primary); color: white; border: none; cursor: pointer; display: none; align-items: center; justify-content: center; font-size: 20px; z-index: 99; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);">↑</button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

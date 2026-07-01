@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Smart Manufacturing Platform</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/webp" href="../assets/logo.webp">
+</head>
+<body>
+  <div class="preloader">
+    <div class="preloader-content">
+      <div class="logo-preloader"><img src="../assets/logo.webp" alt="Logo"></div>
+      <div class="loading-dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="navbar">
+      <a href="../index.html" class="logo"><img src="../assets/logo.webp" alt="Logo"></a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="products.html">Products</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="auth-buttons">
+        <a href="login.html" class="btn btn-text">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="min-height: 50vh;">
+      <div class="hero-content">
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you. Our team is ready to help.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <h2 class="section-title">Contact Information</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <h3>Email</h3>
+          <p><a href="mailto:info@example.com">info@example.com</a></p>
+          <p><a href="mailto:support@example.com">support@example.com</a></p>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <h3>Phone</h3>
+          <p><a href="tel:+1234567890">+1 (234) 567-8900</a></p>
+          <p>Mon-Fri, 9AM-6PM EST</p>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <h3>Address</h3>
+          <p>123 Manufacturing Ave<br>Industrial City, ST 12345</p>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps?q=123%20Manufacturing%20Ave%2C%20Industrial%20City&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Stackly office location map">
+        </iframe>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Send us a Message</h2>
+      <div class="form-container">
+        <form>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p style="color: #ccc;">Leading provider of smart manufacturing solutions.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">📷</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="features.html">Features</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Smart Manufacturing Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" style="position: fixed; bottom: 20px; right: 20px; width: 50px; height: 50px; border-radius: 50%; background: var(--primary); color: white; border: none; cursor: pointer; display: none; align-items: center; justify-content: center; z-index: 99; box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

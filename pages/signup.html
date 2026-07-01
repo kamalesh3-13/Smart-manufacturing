@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign Up - Smart Manufacturing Platform">
+  <title>Sign Up | Smart Manufacturing Platform</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/webp" href="../assets/logo.webp">
+  <style>
+    .signup-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 0 2rem;
+      align-items: center;
+    }
+
+    .signup-form-side {
+      animation: slideInRight 0.6s ease-out;
+    }
+
+    .signup-info-side {
+      animation: slideInLeft 0.6s ease-out;
+    }
+
+    .form-container-signup {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      border-top: 4px solid var(--primary);
+    }
+
+    .form-title-signup {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .form-subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .form-group-signup {
+      margin-bottom: 20px;
+      animation: slideUp 0.6s ease-out backwards;
+    }
+
+    .form-group-signup:nth-child(1) { animation-delay: 0.1s; }
+    .form-group-signup:nth-child(2) { animation-delay: 0.2s; }
+    .form-group-signup:nth-child(3) { animation-delay: 0.3s; }
+    .form-group-signup:nth-child(4) { animation-delay: 0.4s; }
+    .form-group-signup:nth-child(5) { animation-delay: 0.5s; }
+    .form-group-signup:nth-child(6) { animation-delay: 0.6s; }
+
+    .form-group-signup label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .form-group-signup input {
+      width: 100%;
+      padding: 14px;
+      border: 2px solid #e0e0e0;
+      border-radius: 6px;
+      font-size: 16px;
+      font-family: inherit;
+      transition: all 0.3s ease;
+      background: #fafafa;
+    }
+
+    .form-group-signup input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(255, 140, 0, 0.15);
+      transform: translateY(-2px);
+      background: #fff;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .checkbox-group input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      cursor: pointer;
+      accent-color: var(--primary);
+    }
+
+    .checkbox-group label {
+      margin-bottom: 0;
+      font-size: 14px;
+      color: #666;
+      cursor: pointer;
+    }
+
+    .submit-btn-signup {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .submit-btn-signup:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(255, 140, 0, 0.3);
+    }
+
+    .submit-btn-signup:active {
+      transform: translateY(-1px);
+    }
+
+    .login-link {
+      text-align: center;
+      margin-top: 20px;
+      color: #666;
+      font-size: 14px;
+    }
+
+    .login-link a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .login-link a:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    .info-section {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .info-section h3 {
+      font-size: 24px;
+      color: var(--text);
+      margin-bottom: 20px;
+    }
+
+    .info-section p {
+      color: #666;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .benefits-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .benefits-list li {
+      padding: 12px 0 12px 35px;
+      position: relative;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .benefits-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--success);
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .trust-badges {
+      display: flex;
+      gap: 15px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .badge-item {
+      background: #f5f5f5;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      flex: 1;
+      min-width: 120px;
+    }
+
+    .badge-item .icon {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .badge-item p {
+      font-size: 12px;
+      color: #666;
+      margin: 0;
+    }
+
+    @media (max-width: 768px) {
+      .signup-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .form-title-signup {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="preloader-content">
+      <div class="logo-preloader">
+        <img src="../assets/logo.webp" alt="Logo">
+      </div>
+      <div class="loading-dots">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="navbar">
+      <a href="../index.html" class="logo">
+        <img src="../assets/logo.webp" alt="Logo">
+      </a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="products.html">Products</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="auth-buttons">
+        <a href="login.html" class="btn btn-text">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home" style="min-height: 40vh; padding: 60px 2rem 30px;">
+      <div class="hero-content">
+        <h1>Create Your Account</h1>
+        <p>Join thousands of manufacturers transforming their operations with our platform</p>
+      </div>
+    </section>
+
+    <!-- SIGNUP SECTION -->
+    <section class="section" style="padding-bottom: 80px;">
+      <div class="signup-container">
+        <!-- SIGNUP FORM -->
+        <div class="signup-form-side">
+          <div class="form-container-signup">
+            <h2 class="form-title-signup">Get Started</h2>
+            <p class="form-subtitle">Create your account in minutes</p>
+            
+            <form id="signupForm">
+              <div class="form-group-signup">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John" required>
+              </div>
+
+              <div class="form-group-signup">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+              </div>
+
+              <div class="form-group-signup">
+                <label for="company">Company Name *</label>
+                <input type="text" id="company" name="company" placeholder="Your Company" required>
+              </div>
+
+              <div class="form-group-signup">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group-signup">
+                <label for="password">Password *</label>
+                <input type="password" id="password" name="password" placeholder="At least 8 characters" required>
+                <div class="password-strength" style="margin-top: 8px; font-size: 12px; color: #ff9800;"></div>
+              </div>
+
+              <div class="form-group-signup">
+                <label for="confirmPassword">Confirm Password *</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" required>
+              </div>
+
+              <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the <a href="#" style="color: var(--primary);">Terms of Service</a> and <a href="#" style="color: var(--primary);">Privacy Policy</a></label>
+              </div>
+
+              <div class="checkbox-group">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Send me updates about new features and best practices</label>
+              </div>
+
+              <button type="submit" class="submit-btn-signup">Create Account</button>
+
+              <div class="login-link">
+                Already have an account? <a href="login.html">Sign In</a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- INFO SECTION -->
+        <div class="signup-info-side">
+          <div class="info-section">
+            <h3>Why Choose Us?</h3>
+            <p>Join hundreds of manufacturers who have already transformed their operations with our platform.</p>
+            
+            <ul class="benefits-list">
+              <li><strong>Real-Time Monitoring</strong> - Track all operations in real-time</li>
+              <li><strong>AI-Powered Analytics</strong> - Predictive insights to optimize production</li>
+              <li><strong>Easy Integration</strong> - Works with your existing equipment</li>
+              <li><strong>24/7 Support</strong> - Expert support team always available</li>
+              <li><strong>Enterprise Security</strong> - Military-grade data protection</li>
+              <li><strong>Scalable Solution</strong> - Grows with your business</li>
+            </ul>
+
+            <div class="trust-badges">
+              <div class="badge-item">
+                <div class="icon">📊</div>
+                <p><strong>500+</strong> Active Users</p>
+              </div>
+              <div class="badge-item">
+                <div class="icon">⭐</div>
+                <p><strong>4.9/5</strong> Rating</p>
+              </div>
+              <div class="badge-item">
+                <div class="icon">🛡️</div>
+                <p><strong>99.99%</strong> Uptime</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-section" style="margin-top: 30px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; box-shadow: 0 10px 40px rgba(255, 140, 0, 0.2);">
+            <h3 style="color: white; margin-bottom: 15px;">Free Trial Includes:</h3>
+            <ul class="benefits-list">
+              <li style="color: white;">14 days unlimited access</li>
+              <li style="color: white;">All premium features included</li>
+              <li style="color: white;">No credit card required</li>
+              <li style="color: white;">Full onboarding support</li>
+              <li style="color: white;">Cancel anytime, no questions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section" style="text-align: center; background: linear-gradient(135deg, #f5f5f5 0%, #fff 100%); border-radius: 12px;">
+      <h2 style="font-size: 28px; margin-bottom: 15px;">Questions Before Getting Started?</h2>
+      <p style="font-size: 16px; color: #666; margin-bottom: 25px;">Our sales team is here to help you find the perfect plan for your business.</p>
+      <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary">Contact Sales</a>
+        <a href="#" class="btn btn-outline">Schedule a Demo</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p style="margin-bottom: 15px; color: #ccc;">Leading provider of AI-powered smart manufacturing solutions for Industry 4.0.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" title="Facebook">f</a>
+          <a href="#" class="social-link" title="Twitter">𝕏</a>
+          <a href="#" class="social-link" title="LinkedIn">in</a>
+          <a href="#" class="social-link" title="Instagram">📷</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="products.html#smart-factory">Smart Factory</a></li>
+          <li><a href="products.html#predictive">Predictive Maintenance</a></li>
+          <li><a href="products.html#quality">Quality Control</a></li>
+          <li><a href="products.html#supply">Supply Chain</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Newsletter</h3>
+        <p style="margin-bottom: 15px; color: #ccc; font-size: 14px;">Subscribe for updates.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Smart Manufacturing Platform. All rights reserved. | <a href="#" style="color: var(--primary);">Privacy Policy</a> | <a href="#" style="color: var(--primary);">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" style="position: fixed; bottom: 20px; right: 20px; width: 50px; height: 50px; border-radius: 50%; background: var(--primary); color: white; border: none; cursor: pointer; display: none; align-items: center; justify-content: center; font-size: 20px; z-index: 99; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);">↑</button>
+
+  <script src="../js/main.js"></script>
+  <script>
+    // Signup form specific validation
+    document.getElementById('signupForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirmPassword').value;
+      
+      if (password !== confirmPassword) {
+        alert('Passwords do not match!');
+        return;
+      }
+      
+      if (password.length < 8) {
+        alert('Password must be at least 8 characters long!');
+        return;
+      }
+      
+      // Show success message
+      const successDiv = document.createElement('div');
+      successDiv.className = 'success-message';
+      successDiv.textContent = '✓ Account created successfully! Please check your email to verify.';
+      this.parentElement.insertBefore(successDiv, this);
+      
+      // Reset form
+      this.reset();
+      
+      // Remove message after 5 seconds
+      setTimeout(() => {
+        successDiv.remove();
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
